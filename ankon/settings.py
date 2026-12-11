@@ -96,7 +96,7 @@ DATABASES = {
         'PORT': '5432',
         'OPTIONS': {
             # Elenca tutti gli schemi in ordine di preferenza, incluso 'public'
-            'options': '-c search_path=geodati,money,public,rubrica,sistema'
+            'options': '-c search_path=sistema,geodati,bridge,money,public,rubrica'
         },
 
     }
